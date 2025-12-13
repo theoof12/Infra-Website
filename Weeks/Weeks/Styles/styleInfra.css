@@ -1,0 +1,65 @@
+ul{
+	display:flex;
+	flex-direction:row;
+	justify-content:space-between;
+	align-items:center;
+	
+}
+
+#ALU{
+	display:flex;
+	justify-content:center;
+	align-items:center;
+}
+
+.content{
+	display:flex;
+	justify-content:center;
+	flex-direction:column;
+	align-items:center;
+}
+
+#excep{
+	flex-direction:column;
+	align-items:start;
+}
+
+.subject{
+	font-weight:bold;
+}
+
+#homeNav{
+	flex-direction:column;
+	justify-content: space-between;
+	height: 100vh;
+}
+
+.homeLi{
+	background-color: #FF3333;
+	display:flex;
+	padding:2%;
+	border-radius: 4px;
+}
+
+#homeNavCont{
+	background-color: #57c9c9;
+	height: 100vh;
+	border-radius:10px;
+}
+
+#pageNavCont{
+	background-color: #57c9c9;
+	border-radius:10px;
+	padding: 3%;
+}
+
+#transistor{
+	display:flex;
+	margin-left:39%;
+}
+
+#columnli{
+	
+	
+	
+}
