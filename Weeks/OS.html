@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width">
+		<title>Infrastructure Notes</title>
+		<link href="Styles/styleInfra.css" rel="stylesheet">	
+	</head>
+		<body>
+			<nav id="pageNavCont"> 
+				<ul>
+					<li class="homeLi"> <a href="Week1.html"> Week 1</a></li>
+					<li class="homeLi"> <a href="Week2.html"> Week 2</a></li>
+					<li class="homeLi"> <a href="Week3.html"> Week 3</a></li>
+					<li class="homeLi"> <a href="Week4.html"> Week 4</a></li>
+					<li class="homeLi"> <a href="ComputerHardware.html"> Computer Hardware</a></li>
+					<li class="homeLi"> <a href="DataProcessing.html"> Data Processing</a></li>
+					<li class="homeLi"> <a href="GitHub.html"> GitHub</a></li>
+					<li class="homeLi"> <a href="Files.html"> Files</a></li>
+					<li class="homeLi"> <a href="OS.html"> OS</a></li>
+					<li class="homeLi"> <a href="Networking.html"> Networking</a></li>
+					<li class="homeLi"> <a href="../Infrastructure.html"> Return Home</a></li>
+				</ul>
+			</nav>
+			<div class="content">
+				<h1 class="subject">OS</h1>
+				<h2> Go to <a href="Files.html"> this page</a> for file system management.</h2>
+									<h1>System Manegement</h1>
+					<dl>
+						<dt class="subject">OS</dt>
+							<dd>
+							An OS does multiple things. It handles Resource management, Process management, and file system management.
+							</dd>
+					</dl>
+				<h1>Different managements</h1>
+					<dl>
+						<dt class="subject">Resource Management</dt>
+							<dd>Os allocates RAM to each program <br>
+
+								Prevents programs from overwriting each other <br>
+
+								let the computer act like it has more memory in the OS or SSD <br>
+
+								Os communicates with input/output & hardware interference through APIs <br>
+							</dd>
+						<dt class="subject">Processs Management</dt>
+							<dd>Os manages processes (program in execution) <br>
+
+								Os batches processes: starts, pauses, resumes and stops programs) <br>
+
+								Os schedules CPU time among multiplier processes <br>
+								</dd>
+					</dl>
+				
+					<dl>
+						<dt class="subject">Bootup process to OS</dt>
+						<dd>
+							<ol>
+								<li>CPU readers from <a href="ComputerHardware.html">ROM</a></li>
+								<li><a href="ComputerHardware.html">BIOS/UEFI</a> rums tests to check hardware(POST)</li>
+								<li>BIOS/UEFI follows boot order to load bootloader into mem</li>
+								<li>Bootloader finds OS kernal on storage disk</li>
+								<li>Loads kernal into ram</li>
+								<li>OS kernal takes control.</li>
+							</ol>
+						
+						</dd>
+					</dl>
+				<h1>Why is OS needed?</h1>
+					<p>Coordinates usage of hardware(Resource management)<br>
+					Gives user interface<br>
+					makes sure multitask works properly/it can happen at all<br>
+					manages files (pls visit files page for more info on this)\
+					</p>
+					
+				<h1>Different forms of UI</h1>
+					<p>2 different forms of UI: CLI and GUI</p>
+					<ol>
+						<li>Graphical user interfance: For general use, easy to use, uses icons, windows, menus.</li>
+						<li>Command Line interface: poweful for devs, automaton and scripting.</li>
+					</ol>
+			</div>
+		</body>
+		
+</html>

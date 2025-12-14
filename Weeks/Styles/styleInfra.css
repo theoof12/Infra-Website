@@ -37,7 +37,7 @@ ul{
 .homeLi{
 	background-color: #FF3333;
 	display:flex;
-	padding:2%;
+	padding:1%;
 	border-radius: 4px;
 }
 
@@ -59,7 +59,28 @@ ul{
 }
 
 #columnli{
+	display:flex;
+	justify-content: center;
+	flex-direction:column;
 	
+	
+}
+
+dt{
+	display:flex;
+	justify-content: center;
+}
+
+dd{
+	display:flex;
+	justify-content: center;
+	flex-direction:column;
+}
+
+#ALUfix{
+	display:flex;
+	flex-direction:row;
+	white-space: nowrap;
 	
 	
 }

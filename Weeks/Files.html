@@ -17,46 +17,74 @@
 					<li class="homeLi"> <a href="DataProcessing.html"> Data Processing</a></li>
 					<li class="homeLi"> <a href="GitHub.html"> GitHub</a></li>
 					<li class="homeLi"> <a href="Files.html"> Files</a></li>
+					<li class="homeLi"> <a href="OS.html"> OS</a></li>
+					<li class="homeLi"> <a href="Networking.html"> Networking</a></li>
 					<li class="homeLi"> <a href="../Infrastructure.html"> Return Home</a></li>
 				</ul>
 			</nav>
 			<div class="content">
-				<h1>System Manegement</h1>
+			
+			<dl>
+			<dt class="subject">File system management</dt>
+							<dd>Os handles multi user acount  <br>
+
+								Prevents users and programs from interfering with each other <br>
+
+								Ps manages files, folders and permisssions <br>
+
+								Os handles read/write requests <br>
+
+							</dd>
+			</dl>
+				<h1> Different Files storage methods</h1>
+				<p> There are 2 different files storage methods, lossy and lossless.
 					<dl>
-						<dt class="subject">OS</dt>
+						<dt class="subject">Difference of file storeage method.</dt>
 							<dd>
-							An OS does multiple things. It handles Resource management, Process management, and file system management.
+								Lossy reduces file size by permantly removing less important data.<br> Used in images audio an video, like JPEG or MP3.
+								Lossless reduces file size through compresion algorithms, 2 different types.<br> Loses less pixels, orginal file easily restored. Used for stuff like ZIP, PNG, GIF and FLAC.
+							
 							</dd>
+							
+						<dt class="subject">Different Lossless compression methods.</dt>
+						<dd>
+						The first one is Redundancy reduction, where it removes not needed stuff using run length encoding. AAABBB, for instance, would become 3A3B.<br>
+						The Seceond method is dictionary method, where it looks for repeated data and makes a smaller bit of data representing it in the dictonary.
+						</dd>
 					</dl>
-				<h1>Different managements</h1>
-					<dl>
-						<dt class="subject">File system management</dt>
-							<dd>Os handles multi user acount  
-
-								Prevents users and programs from interfering with each other 
-
-								Ps manages files, folders and permisssions\ 
-
-								Os handles read/write requests
-
-							</dd>
-						<dt class="subject">Resource Management</dt>
-							<dd>Os allocates RAM to each program 
-
-								Prevents programs from overwriting each other 
-
-								;let the computer act like it has more memory in the OS or SSD 
-
-								Os communicates with input/output & hardware interference through APIs 
-							</dd>
-						<dt class="subject">Processs Management</dt>
-							<dd>Os manages processes (program in execution) 
-
-								Os manages processes: starts, pauses, resumes and stops programs) 
-
-								Os schedules CPU time among multiplier processes 
-								</dd>
-					</dl>
+					
+					
+					
+				<h1>METADATA</h1>
+				<p> How the systems/computer can recognize file types and other informations.</p>
+					<dt class="subject">What All metadata contains</dt>
+					<dd>
+						<ol>
+							<li>The size of the file</li>
+							<li>When the file was made</li>
+							<li>What kind of file(Uses"magic number")</li>
+						</ol>
+					</dd>
+					<dt class="subject">What Audio metadata contains</dt>
+					<dd>
+						<ol>
+							<li>Exact Audio Format</li>
+							<li>Sample rate(What determines quality of audio)</li>
+							<li>Byte rate</li>
+							<li>Number of channels</li>
+							<li>Size of the main data.</li>
+						</ol>
+					</dd>
+					<dt class="subject">What image metadata contains</dt>
+					<dd>
+						<ol>
+							<li>Reserved amount of space</li>
+							<li>image width</li>
+							<li>image height</li>
+							<li>Number of image planes</li>
+							<li>Color depth.</li>
+						</ol>
+					</dd>
 			</div>
 		</body>
 </html>
